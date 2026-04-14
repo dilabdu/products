@@ -1,0 +1,7 @@
+@plugin "daisyui";
+@import "tailwindcss";
+@layer {
+  .align-elements {
+    @apply max-w-5xl mx-auto px-5;
+  }
+}
